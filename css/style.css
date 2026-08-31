@@ -63,35 +63,34 @@ code {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: flex-start;
+  align-items: center;
+  text-align: center;
   min-height: 100vh;
-  padding: 0 2rem 0 6rem;
+  padding: 8rem 2rem 6rem;
 }
 .centered h1 {
   font-size: 2rem;
   letter-spacing: 0.2em;
-  margin-bottom: 2.4rem;
+  margin-bottom: 3.2rem;
 }
 .centered h5 {
-  padding-left: 50px;
   font-size: 1.2rem;
   letter-spacing: 0.12em;
   font-weight: 300;
+  margin-bottom: 1.2rem;
+}
+.centered h5:last-child {
+  margin-bottom: 0;
 }
 .centered h5 a:hover {
   color: var(--teal);
 }
 
-/* Home layout */
-.home-hero {
+/* Home nav */
+.home-nav {
   display: flex;
-  flex-direction: row;
-  align-items: flex-start;
-  gap: 4rem;
-}
-.home-portrait {
-  max-width: 22rem;
-  width: 100%;
+  flex-direction: column;
+  align-items: center;
 }
 
 /* Inner pages */
@@ -152,17 +151,7 @@ article > time {
 /* Mobile */
 @media (max-width: 600px) {
   .centered {
-    padding: 3rem 1.5rem;
-  }
-  .centered h5 {
-    padding-left: 0;
-  }
-  .home-hero {
-    flex-direction: column;
-    gap: 2rem;
-  }
-  .home-portrait {
-    max-width: 100%;
+    padding: 7rem 1.5rem 5rem;
   }
   .page {
     padding: 3rem 1.5rem;
@@ -184,6 +173,13 @@ article > time {
 .site-mark:hover {
   color: var(--red);
   opacity: 1;
+}
+
+/* Site mark at the top — home page */
+.site-mark--top {
+  bottom: auto;
+  top: 3.5rem;
+  opacity: 0.9;
 }
 
 /* Projects page sections */
